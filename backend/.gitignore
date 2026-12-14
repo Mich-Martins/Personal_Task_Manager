@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+supabase_settings.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local database
+db.sqlite3
