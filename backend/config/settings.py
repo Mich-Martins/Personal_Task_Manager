@@ -68,7 +68,7 @@ MIDDLEWARE = [
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "https://michaelm-task-manager.onrender.com/",
-
+    "https://personal-task-manager-2a75.onrender.com/",
 ]
 
 ROOT_URLCONF = 'config.urls'
